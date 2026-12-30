@@ -1,10 +1,10 @@
-# OmniFetch for Android — v1.10.3
+# OmniFetch for Android — v1.10.4
 
-## What's New in v1.10.3
+## What's New in v1.10.4
 
-- **Generic Web Media Extractor:** Added a fast native HTML5, JSON-LD, OpenGraph, embedded player-config, iframe-embed, and multi-item gallery extractor as a companion fallback to `yt-dlp` so standard web video and gallery pages resolve reliably.
-- **Improved CDN Header & Stream Handling:** Propagates `User-Agent`, `Referer`, `Origin`, `Accept-Language`, and optional matching domain cookies across direct downloads, image downloads, and `yt-dlp`, plus routes HLS/DASH (`.m3u8`/`.mpd`) streams cleanly with automatic fallback.
-- **URL Normalization & Error Clarity:** Automatically fixes malformed extra slashes in pasted URL schemes (e.g., `https:///...`) and provides clearer error messages for HTTP 403, refused connections, and browser verification pages.
+- **Tiered Primary Video Selection:** Prioritizes main player configs, HTML5 `<video>`/`<source>`, JSON-LD, and OpenGraph tags ahead of loose page scans so related-video previews and thumbnails never pollute single-video downloads or quality chips.
+- **Trailing-Slash & Redirect Handling:** Fixed media extension detection on URLs with trailing slashes (`.../file.mp4/?...`), resolved CDN redirect chains once before segmented parallel downloads, and preserved transient same-origin session cookies in memory without logging or saving them.
+- **IPv6/4G+ Compatibility & Faster Timeouts:** Removed forced IPv4 in `yt-dlp` to avoid timeouts on IPv6-primary mobile networks and tightened generic page probe timeouts so slow or unreachable hosts never stall extraction.
 
 ---
 
@@ -27,5 +27,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.3**.
-- **Manual install:** Download **`OmniFetch-v1.10.3-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.4**.
+- **Manual install:** Download **`OmniFetch-v1.10.4-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).

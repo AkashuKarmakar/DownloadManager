@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "1.10.3",
-  "apkFileName": "OmniFetch-v1.10.3-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.3-arm64-v8a.apk",
-  "sha256": "4a304857b17781b41cf4ffba727d2bda8586d079ed4a02da3c9e04232acf5b49",
-  "sizeBytes": 58570342,
-  "releaseNotes": "• Added a fast native web media extractor (HTML5, JSON-LD, OpenGraph, player configs, iframe embeds, and multi-item galleries) as a fallback alongside yt-dlp\n• Propagated User-Agent, Referer, Origin, Accept-Language, and matching domain cookies across direct downloads, image downloads, and yt-dlp\n• Routed HLS/DASH (.m3u8/.mpd) streams cleanly with automatic fallback and fixed malformed URL schemes (e.g., https:///...)\n• Clearer error messages for HTTP 403, refused connections, and browser verification checks"
+  "versionCode": 22,
+  "versionName": "1.10.4",
+  "apkFileName": "OmniFetch-v1.10.4-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.4-arm64-v8a.apk",
+  "sha256": "a8fd6812ca3b8fd8b078ab3e5b04ccc9cad46289a4a96e60a15ed89d255750e2",
+  "sizeBytes": 58572074,
+  "releaseNotes": "• Tiered primary video selection prioritizes main player configs, HTML5 <video>/<source>, JSON-LD, and OpenGraph tags ahead of loose page scans\n• Fixed media extension detection on URLs with trailing slashes (.../file.mp4/?...)\n• Resolved CDN redirect chains once before segmented parallel downloads and kept transient same-origin session cookies in memory only\n• Removed forced IPv4 in yt-dlp for better IPv6/4G+ compatibility and tightened generic probe timeouts"
 }
