@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "1.10.1",
-  "apkFileName": "OmniFetch-v1.10.1-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.1-arm64-v8a.apk",
-  "sha256": "cc41a7d2fbb184bf7db4750d231caefbe878bd56a779e13fcacbf3dfd054746f",
-  "sizeBytes": 58557966,
-  "releaseNotes": "• Fixed wrapped vertical file size text ('3/5/./9/M/B') on Save to Private download cards using FlowRow\n• Faster MP3 conversion (-compression_level 7) plus live 'Converting to MP3...' / 'Merging video & audio...' progress status\n• Encrypted thumbnail sidecars preserve song/video cover art inside Private Safe and when moving back out to Downloads\n• Replaced hardcoded 'Exported' label with real file type labels (Audio MP3, Video MP4, Image (JPG))"
+  "versionCode": 20,
+  "versionName": "1.10.2",
+  "apkFileName": "OmniFetch-v1.10.2-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.2-arm64-v8a.apk",
+  "sha256": "0841a96ca4e53b3415cc861d8393851b403ef12cf814a8ae55ede9fafa480df0",
+  "sizeBytes": 58559374,
+  "releaseNotes": "• Removed duplicate 'OmniFetch Audio' header logo and label inside the audio playback notification\n• Replaced the dark inner box and generic app icon with a clean, transparent music player layout\n• Displays each song's actual rounded album art / download cover thumbnail (with a music note fallback)"
 }

@@ -1,10 +1,8 @@
-# OmniFetch for Android — v1.10.1
+# OmniFetch for Android — v1.10.2
 
-## What's New in v1.10.1
+## What's New in v1.10.2
 
-- **Fixed Wrapped File Size on Download Cards:** Switched the download card metadata row to `FlowRow` with single-line size formatting so labels like `Audio MP3 • Private` no longer wrap `35.9 MB` vertically character-by-character.
-- **Faster MP3 Conversion & Status Feedback:** Enabled `libmp3lame` fast preset (`-compression_level 7`) to significantly cut post-download MP3 conversion time on mobile CPUs and added live `"Converting to MP3..."` / `"Merging video & audio..."` progress status notifications.
-- **Preserved Song & Video Thumbnails Across Private Safe + Real Quality Labels:** Encrypts and stores a thumbnail sidecar inside Private Safe (zero leak), shows real cover art in Private Safe Audio, restores the exact cover image when moving out to Downloads, and displays real labels (`Audio MP3`, `Video MP4`, `Image (JPG)`) instead of `Exported`.
+- **Redesigned Audio Notification UI:** Removed the duplicate `OmniFetch Audio` logo/header row and nested dark card background so the notification blends cleanly into the system shade, and replaced the generic app icon with the **actual song's rounded album art / download cover image** (falling back to a sleek music note tile when no artwork exists). Top-right `✕` close button remains active on both lock screen and notification shade.
 
 ---
 
@@ -27,5 +25,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.1**.
-- **Manual install:** Download **`OmniFetch-v1.10.1-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.2**.
+- **Manual install:** Download **`OmniFetch-v1.10.2-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
