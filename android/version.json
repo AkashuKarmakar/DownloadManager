@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
-  "apkFileName": "OmniFetch-v1.4.0-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.4.0-arm64-v8a.apk",
-  "sha256": "95f528d87e15f8ef0197fcedb3e7a92691468d60f64cf2ad3f538652cc345b14",
-  "sizeBytes": 58394686,
-  "releaseNotes": "• Upgraded Add Link sheet with a dedicated Images section for Facebook & Instagram links\n• Shows image count, thumbnail preview strip for multi-photo posts/carousels, and one-tap Download Image / All N Images button\n• Photo-only posts hide video quality chips for a cleaner experience\n• Queues each high-resolution image in your chosen .JPG or .PNG format from Settings"
+  "versionCode": 6,
+  "versionName": "1.4.1",
+  "apkFileName": "OmniFetch-v1.4.1-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.4.1-arm64-v8a.apk",
+  "sha256": "af87a875c823270adfe51e2be6304f05539207b26f2b11817ca8ba3f552309e8",
+  "sizeBytes": 58396382,
+  "releaseNotes": "• Fixed Instagram photo & carousel extraction when cookies.txt is loaded (falls back from yt-dlp to built-in image extractor with domain-scoped cookies)\n• Expanded Instagram HTML/JSON parsing (2.5 MB read limit, image_versions2 candidates) and filtered out profile avatars\n• Removed (GitHub) from the App updates section in Settings"
 }

@@ -1,10 +1,9 @@
-# OmniFetch for Android — v1.4.0
+# OmniFetch for Android — v1.4.1
 
-## What's New in v1.4.0
+## What's New in v1.4.1
 
-- **Upgraded Add Link Sheet for Single & Multi-Image Downloads:** When you paste or share a Facebook or Instagram link, the **Add Link** sheet now shows a dedicated **Images** section with image count, a scrollable thumbnail preview strip (for multi-photo posts/carousels), and a one-tap **`Download Image (.JPG/.PNG)`** / **`Download All N Images (.JPG/.PNG)`** button using your Settings format preference.
-- **Cleaner Photo-Only Post Experience:** Photo-only Facebook and Instagram links automatically highlight the image download button and hide irrelevant video quality chips so downloading is instant and clutter-free.
-- **Batch Image Queue:** Downloading multiple images from a carousel/post queues each high-resolution image cleanly into the Download manager.
+- **Fixed Instagram Photo & Carousel Extraction with `cookies.txt`:** When `cookies.txt` is loaded and you paste an Instagram photo/carousel link (where `yt-dlp` reports `No video formats found!`), OmniFetch now automatically falls back to its built-in image extractor (using your private `cookies.txt` when needed) to extract single or multi-photo images in `.JPG`/`.PNG`.
+- **Cleaner Settings Update Label:** Removed `(GitHub)` from the **App updates** section in Settings.
 
 ---
 
@@ -27,5 +26,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.4.0**.
-- **Manual install:** Download **`OmniFetch-v1.4.0-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.4.1**.
+- **Manual install:** Download **`OmniFetch-v1.4.1-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
