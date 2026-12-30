@@ -1,8 +1,10 @@
-# OmniFetch for Android — v1.9.2
+# OmniFetch for Android — v1.10.0
 
-## What's New in v1.9.2
+## What's New in v1.10.0
 
-- **Fixed Private Safe Fingerprint / Biometric Unlock:** Added the required `USE_BIOMETRIC` and `USE_FINGERPRINT` permissions to `AndroidManifest.xml`, explicitly set `BIOMETRIC_STRONG | BIOMETRIC_WEAK` authenticators on Android 11+ (matching Realme UI / ColorOS requirements), built the prompt with the `Activity` context, and added clear error/retry feedback for failed or unavailable biometric attempts. Also hardened the phone lock-screen fallback prompt.
+- **Smart 4K / 1440p Resolution Bucket Matching:** Properly detects and labels **`4K`**, **`1440p`**, **`1080p`**, **`720p`**, **`480p`**, and **`360p`** even for ultrawide/cropped (e.g. `3840×1608`, `2560×1080`) and vertical Shorts/Reels (`2160×3840`, `1440×2560`) videos.
+- **`4K` & `1440p` in Default & Playlist Pickers + VP9 Support:** Added `4K` and `1440p` to default options, Settings **Default quality**, and the **Playlist download** picker. Updated `yt-dlp` and `NewPipe` selectors so **`Best`**, **`4K`**, and **`1440p`** grab full VP9 1440p/2160p streams cleanly (with automatic `.mkv` container fallback if `.mp4` copy muxing fails).
+- **MP3 Audio Quality Setting (`128 / 192 / 320 kbps`):** Choose your preferred MP3 conversion bitrate under **Settings → MP3 audio quality** (applies to both fast direct downloads and `yt-dlp` fallback).
 
 ---
 
@@ -25,5 +27,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.9.2**.
-- **Manual install:** Download **`OmniFetch-v1.9.2-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.0**.
+- **Manual install:** Download **`OmniFetch-v1.10.0-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).

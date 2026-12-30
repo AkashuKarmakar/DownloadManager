@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "1.9.2",
-  "apkFileName": "OmniFetch-v1.9.2-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.9.2-arm64-v8a.apk",
-  "sha256": "7919686141f0677dfd75232da324afd838b29fa718d51f809fd4a07228426fe8",
-  "sizeBytes": 58551254,
-  "releaseNotes": "• Fixed Private Safe fingerprint/biometric unlock by adding required USE_BIOMETRIC & USE_FINGERPRINT permissions to AndroidManifest.xml\n• Explicitly set BIOMETRIC_STRONG | BIOMETRIC_WEAK authenticators on Android 11+, built BiometricPrompt with Activity context, added clear error/retry feedback, and hardened the phone lock-screen fallback"
+  "versionCode": 18,
+  "versionName": "1.10.0",
+  "apkFileName": "OmniFetch-v1.10.0-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.0-arm64-v8a.apk",
+  "sha256": "5c5d72bc9a38ed6268bd0a5d7dd7f4666d627ded8065d3ab5e259dbfb903d9c2",
+  "sizeBytes": 58553322,
+  "releaseNotes": "• Smart 4K / 1440p resolution bucket matching for standard, ultrawide/cropped (e.g. 3840x1608), and vertical Shorts/Reels videos\n• Added 4K and 1440p to default options, Settings Default quality, and Playlist download picker\n• Updated Best / 4K / 1440p selectors to grab full VP9 1440p/2160p streams cleanly (with automatic .mkv fallback if .mp4 muxing fails)\n• New Settings -> MP3 audio quality selector (128 kbps / 192 kbps / 320 kbps) applied to both direct FFmpeg and yt-dlp downloads"
 }
