@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "1.9.1",
-  "apkFileName": "OmniFetch-v1.9.1-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.9.1-arm64-v8a.apk",
-  "sha256": "bba20b0ad10f148dabc12925fad7318df198c1acb4db67894ece1dee522a47ed",
-  "sizeBytes": 58551658,
-  "releaseNotes": "• Added in-memory video frame thumbnails (with play badge) and embedded audio album art inside Private Safe (zero temp files on disk)\n• Added full-screen PrivateNowPlayingScreen music player UI inside Private Safe matching Now Playing (Cover/Lyric toggle, album-art gradient, SlimSeekBar dot handle, Repeat All / Repeat One / Shuffle, Up Next queue)\n• Seamless playback position handoff between mini bar and full-screen player"
+  "versionCode": 17,
+  "versionName": "1.9.2",
+  "apkFileName": "OmniFetch-v1.9.2-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.9.2-arm64-v8a.apk",
+  "sha256": "7919686141f0677dfd75232da324afd838b29fa718d51f809fd4a07228426fe8",
+  "sizeBytes": 58551254,
+  "releaseNotes": "• Fixed Private Safe fingerprint/biometric unlock by adding required USE_BIOMETRIC & USE_FINGERPRINT permissions to AndroidManifest.xml\n• Explicitly set BIOMETRIC_STRONG | BIOMETRIC_WEAK authenticators on Android 11+, built BiometricPrompt with Activity context, added clear error/retry feedback, and hardened the phone lock-screen fallback"
 }
