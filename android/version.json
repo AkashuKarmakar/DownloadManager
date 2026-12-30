@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
-  "apkFileName": "OmniFetch-v1.1.0-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.1.0-arm64-v8a.apk",
-  "sha256": "c9164f89b247f9d44c1b610e4baf17ba8213a19d862c5bbac4dfc342b43b25eb",
-  "sizeBytes": 58368286,
-  "releaseNotes": "• GitHub in-app update checker & installer\n• Video Single Loop / Repeat All button & remembered Mute/Unmute\n• Fast Facebook/Instagram extraction + auto-paste Add Link\n• Optional private cookies.txt support for Instagram/Facebook\n• Full-screen Now Playing UI, custom X close notification, and resume position\n• 4–6 parallel HTTP Range download streams & H.264 codec preference"
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkFileName": "OmniFetch-v1.2.0-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.2.0-arm64-v8a.apk",
+  "sha256": "07982cbea05a5b5f348e67e9f2bd08ca954a775760085ed90eec2116d1f65c8a",
+  "sizeBytes": 58383118,
+  "releaseNotes": "• Added Playlist download selector (Select all + checkboxes + thumbnails + duration badges)\n• Two-step flow: pick videos first, then choose resolution (Best/1080p/720p/480p/Audio MP3)\n• Fast NewPipe YouTube playlist extraction + yt-dlp fallback for Facebook/Instagram collections\n• Works from both Add Link and Share sheet"
 }
