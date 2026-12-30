@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
-  "apkFileName": "OmniFetch-v1.2.0-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.2.0-arm64-v8a.apk",
-  "sha256": "07982cbea05a5b5f348e67e9f2bd08ca954a775760085ed90eec2116d1f65c8a",
-  "sizeBytes": 58383118,
-  "releaseNotes": "• Added Playlist download selector (Select all + checkboxes + thumbnails + duration badges)\n• Two-step flow: pick videos first, then choose resolution (Best/1080p/720p/480p/Audio MP3)\n• Fast NewPipe YouTube playlist extraction + yt-dlp fallback for Facebook/Instagram collections\n• Works from both Add Link and Share sheet"
+  "versionCode": 4,
+  "versionName": "1.3.0",
+  "apkFileName": "OmniFetch-v1.3.0-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.3.0-arm64-v8a.apk",
+  "sha256": "c40f74d9a55c89f7af356952ca01aa2a14b563e7d94766245ca495b5db1d96f7",
+  "sizeBytes": 58388242,
+  "releaseNotes": "• Download best-quality Facebook & Instagram images in .JPG or .PNG\n• New Settings -> Image download format selector (.JPG / .PNG)\n• Photo-only posts default to Image option; video posts also include cover image\n• Completed images show image icon and open directly in Gallery/Photos"
 }
