@@ -1,9 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "1.10.4",
-  "apkFileName": "OmniFetch-v1.10.4-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.4-arm64-v8a.apk",
-  "sha256": "a8fd6812ca3b8fd8b078ab3e5b04ccc9cad46289a4a96e60a15ed89d255750e2",
-  "sizeBytes": 58572074,
-  "releaseNotes": "• Tiered primary video selection prioritizes main player configs, HTML5 <video>/<source>, JSON-LD, and OpenGraph tags ahead of loose page scans\n• Fixed media extension detection on URLs with trailing slashes (.../file.mp4/?...)\n• Resolved CDN redirect chains once before segmented parallel downloads and kept transient same-origin session cookies in memory only\n• Removed forced IPv4 in yt-dlp for better IPv6/4G+ compatibility and tightened generic probe timeouts"
+  "versionCode": 23,
+  "versionName": "1.10.5",
+  "apkFileName": "OmniFetch-v1.10.5-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.5-arm64-v8a.apk",
+  "sha256": "42653b6bb87e4f4c8bca028304776ab5b7b1f2762372f7c8416649df1580cb4a",
+  "sizeBytes": 58580958,
+  "releaseNotes": "• Added a generic headless WebView media-sniffer fallback for JavaScript-rendered and single-page web apps when static HTML parsing and yt-dlp find no media\n• Immediate ~1–2s return on primary player-config pages without running a redundant yt-dlp probe\n• Skipped duplicate HTML preview fetches for generic links to reduce latency and HTTP 403 rate-limits"
 }
