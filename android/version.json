@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "1.7.0",
-  "apkFileName": "OmniFetch-v1.7.0-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.7.0-arm64-v8a.apk",
-  "sha256": "b4a0263fb91a47fa283c1b86cf0a39bdf1aba326c002fab8d6c36593406b9d11",
-  "sizeBytes": 58533922,
-  "releaseNotes": "• New Private Save encrypted vault (lock icon in top bar & Settings) for Audio, Video, Images & Documents\n• Hardware-backed Android Keystore + AES-256-CTR seekable encryption with random UUID .bin filenames (hidden from Gallery & File Managers)\n• Built-in PIN/Biometric lock, FLAG_SECURE screenshot blocking, auto-lock on background, and isolated PDF/Text/Image/Video/Audio viewers\n• Import from device (optional delete original), 'Save to Private' toggle in Add Link, Move to Private on downloads, and Export anytime"
+  "versionCode": 12,
+  "versionName": "1.8.0",
+  "apkFileName": "OmniFetch-v1.8.0-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.8.0-arm64-v8a.apk",
+  "sha256": "b81ecd3de055faea8910944732d1022f01744e5972e09e1050d1c2b174a19457",
+  "sizeBytes": 58545978,
+  "releaseNotes": "• Added 3 optional Private Save PIN recovery methods under Vault Security & Recovery (Fingerprint icon):\n  1) Phone lock-screen fallback (device fingerprint, face, PIN, pattern, or password)\n  2) One-time recovery code (XXXX-XXXX-XXXX, copyable & stored as a salted hash)\n  3) Security question (preset or custom question with hashed answer)\n• 'Forgot PIN?' on the lock screen shows whichever options you enabled to reset your PIN without losing files"
 }

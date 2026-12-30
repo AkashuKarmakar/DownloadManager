@@ -1,11 +1,12 @@
-# OmniFetch for Android — v1.7.0
+# OmniFetch for Android — v1.8.0
 
-## What's New in v1.7.0
+## What's New in v1.8.0
 
-- **Private Save (Encrypted In-App Vault):** New PIN/Biometric-locked vault (discreet lock icon in the top header & **Settings → Private Save**) storing **Audio**, **Video**, **Images**, and **Documents** privately inside app storage (`filesDir/private_vault/`) with random UUID `.bin` filenames — completely invisible to Gallery, File Managers, and other apps.
-- **Hardware-Backed AES-256-CTR Seekable Encryption & Screen Privacy:** Streams encrypted videos and audio smoothly via a custom Media3 `DataSource` (zero decrypted video/audio on disk), blocks screenshots/screen recording/Recents previews (`FLAG_SECURE`), and auto-locks on background exit.
-- **Built-in Private Viewers:** Zoomable/swipeable in-memory **Image Viewer**, full-screen **Video Player** (`±10s`, seek, prev/next), isolated **Audio Player** (no lock-screen metadata leak), native **`PdfRenderer` PDF Viewer**, and **Text/MD/CSV/JSON Viewer**.
-- **Multiple Ways to Save:** Import from device (with optional delete-original prompt), toggle **"Save to Private"** directly inside **Add Link**, tap the lock icon on completed downloads to **Move to Private**, or **Export to Downloads** anytime.
+- **3 Optional Private Save PIN Recovery Methods:** Users can enable any combination under **Private Save → Fingerprint icon (`Vault Security & Recovery`)**:
+  1. **Phone lock-screen fallback** (unlock with your device's fingerprint, face, PIN, pattern, or password)
+  2. **One-time recovery code** (`XXXX-XXXX-XXXX`, copyable backup code stored as a salted hash)
+  3. **Security question** (preset or custom question with hashed answer)
+- **`Forgot PIN?` on the Lock Screen:** Shows only the recovery options you enabled to verify identity and reset your PIN without losing any encrypted files.
 
 ---
 
@@ -28,5 +29,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.7.0**.
-- **Manual install:** Download **`OmniFetch-v1.7.0-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.8.0**.
+- **Manual install:** Download **`OmniFetch-v1.8.0-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
