@@ -1,9 +1,8 @@
-# OmniFetch for Android — v1.5.1
+# OmniFetch for Android — v1.6.0
 
-## What's New in v1.5.1
+## What's New in v1.6.0
 
-- **Fixed Instagram Multi-Slide Carousel Truncation:** Replaced fragile `image_versions2` regexes (which broke on `additional_candidates` and `estimated_scans_sizes` arrays) with a balanced JSON parser for `carousel_media`, `edge_sidecar_to_children`, and `image_versions2` blocks.
-- **Hardened Authenticated Instagram JSON Requests:** Added `X-CSRFToken`, `X-IG-WWW-Claim`, `X-ASBD-ID`, and `Sec-Fetch-*` headers on `/api/v1/media/{id}/info/`, added `?__a=1&__d=dis` fallback, increased HTML read limit to `4 MB`, and added detailed extraction diagnostics (without logging any cookie values).
+- **Built-in In-App Image Viewer:** Tapping any downloaded image in the Download tab now opens it directly inside OmniFetch with full-screen viewing, pinch-to-zoom (`1.0x`–`5.0x`) & pan, double-tap zoom, horizontal swipe browsing between downloaded images, and tap-to-toggle top controls (Back, Share, Open in Gallery, Delete).
 
 ---
 
@@ -26,5 +25,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.5.1**.
-- **Manual install:** Download **`OmniFetch-v1.5.1-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.6.0**.
+- **Manual install:** Download **`OmniFetch-v1.6.0-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
