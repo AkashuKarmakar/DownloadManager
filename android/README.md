@@ -1,12 +1,10 @@
-# OmniFetch for Android — v1.8.0
+# OmniFetch for Android — v1.8.1
 
-## What's New in v1.8.0
+## What's New in v1.8.1
 
-- **3 Optional Private Save PIN Recovery Methods:** Users can enable any combination under **Private Save → Fingerprint icon (`Vault Security & Recovery`)**:
-  1. **Phone lock-screen fallback** (unlock with your device's fingerprint, face, PIN, pattern, or password)
-  2. **One-time recovery code** (`XXXX-XXXX-XXXX`, copyable backup code stored as a salted hash)
-  3. **Security question** (preset or custom question with hashed answer)
-- **`Forgot PIN?` on the Lock Screen:** Shows only the recovery options you enabled to verify identity and reset your PIN without losing any encrypted files.
+- **Fixed `+` Import Inside Private Safe:** Hoisted the system file picker launcher into `MainActivity` and paused auto-lock strictly during the picker/device-credential prompt so selecting images, videos, audio, or documents returns directly to the unlocked Private Safe and encrypts them properly.
+- **Improved Export to Downloads:** Exported photos, videos, audio, and documents now also appear immediately in OmniFetch's **Download** tab (not only inside `Downloads/OmniFetch`), and added a **Move out to Downloads** option alongside **Export to Downloads**.
+- **Renamed to "Private Safe" & Cleaner Interior UI:** Renamed all labels to **Private Safe** and removed redundant internal vault/private labels inside the unlocked screen.
 
 ---
 
@@ -29,5 +27,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.8.0**.
-- **Manual install:** Download **`OmniFetch-v1.8.0-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.8.1**.
+- **Manual install:** Download **`OmniFetch-v1.8.1-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).

@@ -1,9 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "1.8.0",
-  "apkFileName": "OmniFetch-v1.8.0-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.8.0-arm64-v8a.apk",
-  "sha256": "b81ecd3de055faea8910944732d1022f01744e5972e09e1050d1c2b174a19457",
-  "sizeBytes": 58545978,
-  "releaseNotes": "• Added 3 optional Private Save PIN recovery methods under Vault Security & Recovery (Fingerprint icon):\n  1) Phone lock-screen fallback (device fingerprint, face, PIN, pattern, or password)\n  2) One-time recovery code (XXXX-XXXX-XXXX, copyable & stored as a salted hash)\n  3) Security question (preset or custom question with hashed answer)\n• 'Forgot PIN?' on the lock screen shows whichever options you enabled to reset your PIN without losing files"
+  "versionCode": 13,
+  "versionName": "1.8.1",
+  "apkFileName": "OmniFetch-v1.8.1-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.8.1-arm64-v8a.apk",
+  "sha256": "7e165ff3647c63b159e1b0d203db568d5b49b2c961817587fc64df6a8d460a3b",
+  "sizeBytes": 58548206,
+  "releaseNotes": "• Fixed '+' import inside Private Safe (hoisted picker launcher into MainActivity and paused auto-lock strictly during system file picker / device lock prompts)\n• Exported videos, photos, audio & documents now appear immediately in the Download tab too; added 'Move out to Downloads' option\n• Renamed 'Private Save' to 'Private Safe' everywhere and cleaned up internal labels inside the unlocked screen"
 }
