@@ -1,10 +1,8 @@
-# OmniFetch for Android — v1.8.1
+# OmniFetch for Android — v1.8.2
 
-## What's New in v1.8.1
+## What's New in v1.8.2
 
-- **Fixed `+` Import Inside Private Safe:** Hoisted the system file picker launcher into `MainActivity` and paused auto-lock strictly during the picker/device-credential prompt so selecting images, videos, audio, or documents returns directly to the unlocked Private Safe and encrypts them properly.
-- **Improved Export to Downloads:** Exported photos, videos, audio, and documents now also appear immediately in OmniFetch's **Download** tab (not only inside `Downloads/OmniFetch`), and added a **Move out to Downloads** option alongside **Export to Downloads**.
-- **Renamed to "Private Safe" & Cleaner Interior UI:** Renamed all labels to **Private Safe** and removed redundant internal vault/private labels inside the unlocked screen.
+- **Thumbnails for Exported Private Safe Images & Videos:** Files moved or exported from **Private Safe** to Downloads now display their real image preview or extracted video frame thumbnail on the Download tab card (including already-exported items).
 
 ---
 
@@ -27,5 +25,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.8.1**.
-- **Manual install:** Download **`OmniFetch-v1.8.1-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.8.2**.
+- **Manual install:** Download **`OmniFetch-v1.8.2-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).

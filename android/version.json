@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "1.8.1",
-  "apkFileName": "OmniFetch-v1.8.1-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.8.1-arm64-v8a.apk",
-  "sha256": "7e165ff3647c63b159e1b0d203db568d5b49b2c961817587fc64df6a8d460a3b",
-  "sizeBytes": 58548206,
-  "releaseNotes": "• Fixed '+' import inside Private Safe (hoisted picker launcher into MainActivity and paused auto-lock strictly during system file picker / device lock prompts)\n• Exported videos, photos, audio & documents now appear immediately in the Download tab too; added 'Move out to Downloads' option\n• Renamed 'Private Save' to 'Private Safe' everywhere and cleaned up internal labels inside the unlocked screen"
+  "versionCode": 14,
+  "versionName": "1.8.2",
+  "apkFileName": "OmniFetch-v1.8.2-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.8.2-arm64-v8a.apk",
+  "sha256": "ba70aa5cbd3ee5299e9a4cb7247cd3cd6d626204873c24c31cf206b3654bc0d5",
+  "sizeBytes": 58548786,
+  "releaseNotes": "• Added thumbnail previews for images and videos moved/exported from Private Safe to Downloads\n• Existing exported images immediately show their real photo thumbnail; exported videos extract a local frame automatically"
 }
