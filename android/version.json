@@ -1,9 +1,9 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.1",
-  "apkFileName": "OmniFetch-v1.4.1-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.4.1-arm64-v8a.apk",
-  "sha256": "af87a875c823270adfe51e2be6304f05539207b26f2b11817ca8ba3f552309e8",
-  "sizeBytes": 58396382,
-  "releaseNotes": "• Fixed Instagram photo & carousel extraction when cookies.txt is loaded (falls back from yt-dlp to built-in image extractor with domain-scoped cookies)\n• Expanded Instagram HTML/JSON parsing (2.5 MB read limit, image_versions2 candidates) and filtered out profile avatars\n• Removed (GitHub) from the App updates section in Settings"
+  "versionCode": 7,
+  "versionName": "1.4.2",
+  "apkFileName": "OmniFetch-v1.4.2-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.4.2-arm64-v8a.apk",
+  "sha256": "e4489a466fba1256b1cc12db33bbf0a56e60c4779d5b0afcbec2d0e3e1ab73e8",
+  "sizeBytes": 58398502,
+  "releaseNotes": "• Fixed Instagram image error ('Could not decode downloaded image data') by scoping image parsing strictly to image_versions2 and blocking video_versions/MP4 URLs\n• Added Meta CDN Referer headers, JPEG/PNG/WebP Accept preference, immediate video/audio MIME rejection, and Android ImageDecoder fallback\n• Cleaned trailing 'View all ... comments' text from extracted Instagram titles"
 }

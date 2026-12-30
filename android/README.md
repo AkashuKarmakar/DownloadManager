@@ -1,9 +1,10 @@
-# OmniFetch for Android — v1.4.1
+# OmniFetch for Android — v1.4.2
 
-## What's New in v1.4.1
+## What's New in v1.4.2
 
-- **Fixed Instagram Photo & Carousel Extraction with `cookies.txt`:** When `cookies.txt` is loaded and you paste an Instagram photo/carousel link (where `yt-dlp` reports `No video formats found!`), OmniFetch now automatically falls back to its built-in image extractor (using your private `cookies.txt` when needed) to extract single or multi-photo images in `.JPG`/`.PNG`.
-- **Cleaner Settings Update Label:** Removed `(GitHub)` from the **App updates** section in Settings.
+- **Fixed Instagram Image Download Error (`Could not decode downloaded image data`):** Strictly scoped Instagram image parsing to `image_versions2` blocks and filtered out `.mp4` / `video_versions` URLs that previously leaked into carousel image downloads.
+- **Improved Image Format Compatibility:** Added `Referer` headers for Meta CDNs, preferred JPEG/PNG/WebP over AVIF, rejected non-image `video/*`/`audio/*` responses immediately, and added Android `ImageDecoder` fallback for WebP/HEIC/AVIF photos.
+- **Cleaner Instagram Titles:** Stripped trailing `"View all ... comments"` and `"Add a comment"` UI text from extracted Instagram captions.
 
 ---
 
@@ -26,5 +27,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.4.1**.
-- **Manual install:** Download **`OmniFetch-v1.4.1-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.4.2**.
+- **Manual install:** Download **`OmniFetch-v1.4.2-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
