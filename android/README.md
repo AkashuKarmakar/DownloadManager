@@ -1,17 +1,17 @@
-# OmniFetch for Android — v1.3.0
+# OmniFetch for Android — v1.4.0
 
-## What's New in v1.3.0
+## What's New in v1.4.0
 
-- **Facebook & Instagram Best-Quality Image Downloads (`.jpg` / `.png`):** Paste or share any public Facebook or Instagram photo/video link to download the highest-resolution image in your chosen format (`Image (JPG)` / `Image (PNG)`). Photo-only posts automatically select the image option by default; video posts also offer the cover/post image alongside video & MP3 options.
-- **Image Format Setting:** Choose between **`.JPG`** (default, quality 98 / lossless pass-through when already JPEG) and **`.PNG`** (lossless) under **Settings → Image download format**.
-- **Direct Gallery Opening:** Completed image downloads show an image icon and open directly in your phone's Gallery/Photos app when tapped.
+- **Upgraded Add Link Sheet for Single & Multi-Image Downloads:** When you paste or share a Facebook or Instagram link, the **Add Link** sheet now shows a dedicated **Images** section with image count, a scrollable thumbnail preview strip (for multi-photo posts/carousels), and a one-tap **`Download Image (.JPG/.PNG)`** / **`Download All N Images (.JPG/.PNG)`** button using your Settings format preference.
+- **Cleaner Photo-Only Post Experience:** Photo-only Facebook and Instagram links automatically highlight the image download button and hide irrelevant video quality chips so downloading is instant and clutter-free.
+- **Batch Image Queue:** Downloading multiple images from a carousel/post queues each high-resolution image cleanly into the Download manager.
 
 ---
 
 ## Key Features
 
 - **Multi-Platform Downloading:** YouTube (`NewPipeExtractor` fast native pipeline + `yt-dlp` fallback), Facebook, Instagram, and other `yt-dlp`-supported sites.
-- **Image Downloading:** Download Facebook & Instagram images at best quality in `.jpg` or `.png` (configurable in Settings).
+- **Single & Multi-Image Downloading:** Download single or multiple Facebook & Instagram images directly from the **Add Link** sheet in best quality `.jpg` or `.png` (configurable in Settings).
 - **Playlist & Batch Downloads:** Full-screen **Playlist download** selector (`Select all`, checkboxes, thumbnails, duration badges) with a two-step quality picker for YouTube, Facebook, and Instagram collections.
 - **High-Speed Parallel Engine:** 4–6 parallel HTTP Range streams (`256 KB` buffers) with resume, automatic retries, byte-completeness checks, atomic FFmpeg mux/MP3 (ID3v2.3 + Xing), and H.264 preference over AV1 for smooth hardware playback.
 - **Quality & Audio Options:** Choose **Best**, **4K / 1440p / 1080p / 720p / 480p / 360p**, **Audio MP3**, or **Image (JPG/PNG)**.
@@ -27,5 +27,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.3.0**.
-- **Manual install:** Download **`OmniFetch-v1.3.0-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.4.0**.
+- **Manual install:** Download **`OmniFetch-v1.4.0-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).

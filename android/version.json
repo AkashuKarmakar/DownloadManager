@@ -1,9 +1,9 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apkFileName": "OmniFetch-v1.3.0-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.3.0-arm64-v8a.apk",
-  "sha256": "c40f74d9a55c89f7af356952ca01aa2a14b563e7d94766245ca495b5db1d96f7",
-  "sizeBytes": 58388242,
-  "releaseNotes": "• Download best-quality Facebook & Instagram images in .JPG or .PNG\n• New Settings -> Image download format selector (.JPG / .PNG)\n• Photo-only posts default to Image option; video posts also include cover image\n• Completed images show image icon and open directly in Gallery/Photos"
+  "versionCode": 5,
+  "versionName": "1.4.0",
+  "apkFileName": "OmniFetch-v1.4.0-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.4.0-arm64-v8a.apk",
+  "sha256": "95f528d87e15f8ef0197fcedb3e7a92691468d60f64cf2ad3f538652cc345b14",
+  "sizeBytes": 58394686,
+  "releaseNotes": "• Upgraded Add Link sheet with a dedicated Images section for Facebook & Instagram links\n• Shows image count, thumbnail preview strip for multi-photo posts/carousels, and one-tap Download Image / All N Images button\n• Photo-only posts hide video quality chips for a cleaner experience\n• Queues each high-resolution image in your chosen .JPG or .PNG format from Settings"
 }
