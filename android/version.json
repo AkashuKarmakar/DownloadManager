@@ -1,9 +1,9 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6.0",
-  "apkFileName": "OmniFetch-v1.6.0-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.6.0-arm64-v8a.apk",
-  "sha256": "583295373337ecd065e24c28e7e34a37a7f80250235a3678b9d4fc7a93dc1041",
-  "sizeBytes": 58431202,
-  "releaseNotes": "• Built-in in-app full-screen Image Viewer: tap any downloaded image to view it directly inside OmniFetch\n• Supports pinch-to-zoom (1.0x–5.0x) & pan, double-tap zoom, and horizontal swipe browsing between downloaded images\n• Tap anywhere to toggle top bar (Back, Share, Open in Gallery, Delete)"
+  "versionCode": 11,
+  "versionName": "1.7.0",
+  "apkFileName": "OmniFetch-v1.7.0-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.7.0-arm64-v8a.apk",
+  "sha256": "b4a0263fb91a47fa283c1b86cf0a39bdf1aba326c002fab8d6c36593406b9d11",
+  "sizeBytes": 58533922,
+  "releaseNotes": "• New Private Save encrypted vault (lock icon in top bar & Settings) for Audio, Video, Images & Documents\n• Hardware-backed Android Keystore + AES-256-CTR seekable encryption with random UUID .bin filenames (hidden from Gallery & File Managers)\n• Built-in PIN/Biometric lock, FLAG_SECURE screenshot blocking, auto-lock on background, and isolated PDF/Text/Image/Video/Audio viewers\n• Import from device (optional delete original), 'Save to Private' toggle in Add Link, Move to Private on downloads, and Export anytime"
 }
