@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "1.8.2",
-  "apkFileName": "OmniFetch-v1.8.2-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.8.2-arm64-v8a.apk",
-  "sha256": "ba70aa5cbd3ee5299e9a4cb7247cd3cd6d626204873c24c31cf206b3654bc0d5",
-  "sizeBytes": 58548786,
-  "releaseNotes": "• Added thumbnail previews for images and videos moved/exported from Private Safe to Downloads\n• Existing exported images immediately show their real photo thumbnail; exported videos extract a local frame automatically"
+  "versionCode": 15,
+  "versionName": "1.9.0",
+  "apkFileName": "OmniFetch-v1.9.0-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.9.0-arm64-v8a.apk",
+  "sha256": "c90b0fdc5e0040c0558837a1056e2afc7f71680df618e56356a8c8204c2b12a6",
+  "sizeBytes": 58540826,
+  "releaseNotes": "• Private Safe videos now play inside the full in-app PlayerActivity (streaming encrypted vault:// media directly with FLAG_SECURE and external open hidden) — identical zoom, hold-to-scrub, brightness/volume swipe, ±10s, rotate, loop, and mute memory features\n• Replaced the tall vertical Material 3 slider handle in Private Safe media bars with the sleek SlimSeekBar dot handle"
 }
