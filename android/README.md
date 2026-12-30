@@ -1,10 +1,10 @@
-# OmniFetch for Android — v1.10.0
+# OmniFetch for Android — v1.10.1
 
-## What's New in v1.10.0
+## What's New in v1.10.1
 
-- **Smart 4K / 1440p Resolution Bucket Matching:** Properly detects and labels **`4K`**, **`1440p`**, **`1080p`**, **`720p`**, **`480p`**, and **`360p`** even for ultrawide/cropped (e.g. `3840×1608`, `2560×1080`) and vertical Shorts/Reels (`2160×3840`, `1440×2560`) videos.
-- **`4K` & `1440p` in Default & Playlist Pickers + VP9 Support:** Added `4K` and `1440p` to default options, Settings **Default quality**, and the **Playlist download** picker. Updated `yt-dlp` and `NewPipe` selectors so **`Best`**, **`4K`**, and **`1440p`** grab full VP9 1440p/2160p streams cleanly (with automatic `.mkv` container fallback if `.mp4` copy muxing fails).
-- **MP3 Audio Quality Setting (`128 / 192 / 320 kbps`):** Choose your preferred MP3 conversion bitrate under **Settings → MP3 audio quality** (applies to both fast direct downloads and `yt-dlp` fallback).
+- **Fixed Wrapped File Size on Download Cards:** Switched the download card metadata row to `FlowRow` with single-line size formatting so labels like `Audio MP3 • Private` no longer wrap `35.9 MB` vertically character-by-character.
+- **Faster MP3 Conversion & Status Feedback:** Enabled `libmp3lame` fast preset (`-compression_level 7`) to significantly cut post-download MP3 conversion time on mobile CPUs and added live `"Converting to MP3..."` / `"Merging video & audio..."` progress status notifications.
+- **Preserved Song & Video Thumbnails Across Private Safe + Real Quality Labels:** Encrypts and stores a thumbnail sidecar inside Private Safe (zero leak), shows real cover art in Private Safe Audio, restores the exact cover image when moving out to Downloads, and displays real labels (`Audio MP3`, `Video MP4`, `Image (JPG)`) instead of `Exported`.
 
 ---
 
@@ -27,5 +27,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.0**.
-- **Manual install:** Download **`OmniFetch-v1.10.0-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.1**.
+- **Manual install:** Download **`OmniFetch-v1.10.1-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
