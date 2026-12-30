@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "1.10.2",
-  "apkFileName": "OmniFetch-v1.10.2-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.2-arm64-v8a.apk",
-  "sha256": "0841a96ca4e53b3415cc861d8393851b403ef12cf814a8ae55ede9fafa480df0",
-  "sizeBytes": 58559374,
-  "releaseNotes": "• Removed duplicate 'OmniFetch Audio' header logo and label inside the audio playback notification\n• Replaced the dark inner box and generic app icon with a clean, transparent music player layout\n• Displays each song's actual rounded album art / download cover thumbnail (with a music note fallback)"
+  "versionCode": 21,
+  "versionName": "1.10.3",
+  "apkFileName": "OmniFetch-v1.10.3-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.3-arm64-v8a.apk",
+  "sha256": "4a304857b17781b41cf4ffba727d2bda8586d079ed4a02da3c9e04232acf5b49",
+  "sizeBytes": 58570342,
+  "releaseNotes": "• Added a fast native web media extractor (HTML5, JSON-LD, OpenGraph, player configs, iframe embeds, and multi-item galleries) as a fallback alongside yt-dlp\n• Propagated User-Agent, Referer, Origin, Accept-Language, and matching domain cookies across direct downloads, image downloads, and yt-dlp\n• Routed HLS/DASH (.m3u8/.mpd) streams cleanly with automatic fallback and fixed malformed URL schemes (e.g., https:///...)\n• Clearer error messages for HTTP 403, refused connections, and browser verification checks"
 }

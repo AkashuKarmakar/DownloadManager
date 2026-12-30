@@ -1,8 +1,10 @@
-# OmniFetch for Android — v1.10.2
+# OmniFetch for Android — v1.10.3
 
-## What's New in v1.10.2
+## What's New in v1.10.3
 
-- **Redesigned Audio Notification UI:** Removed the duplicate `OmniFetch Audio` logo/header row and nested dark card background so the notification blends cleanly into the system shade, and replaced the generic app icon with the **actual song's rounded album art / download cover image** (falling back to a sleek music note tile when no artwork exists). Top-right `✕` close button remains active on both lock screen and notification shade.
+- **Generic Web Media Extractor:** Added a fast native HTML5, JSON-LD, OpenGraph, embedded player-config, iframe-embed, and multi-item gallery extractor as a companion fallback to `yt-dlp` so standard web video and gallery pages resolve reliably.
+- **Improved CDN Header & Stream Handling:** Propagates `User-Agent`, `Referer`, `Origin`, `Accept-Language`, and optional matching domain cookies across direct downloads, image downloads, and `yt-dlp`, plus routes HLS/DASH (`.m3u8`/`.mpd`) streams cleanly with automatic fallback.
+- **URL Normalization & Error Clarity:** Automatically fixes malformed extra slashes in pasted URL schemes (e.g., `https:///...`) and provides clearer error messages for HTTP 403, refused connections, and browser verification pages.
 
 ---
 
@@ -25,5 +27,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.2**.
-- **Manual install:** Download **`OmniFetch-v1.10.2-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.3**.
+- **Manual install:** Download **`OmniFetch-v1.10.3-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
