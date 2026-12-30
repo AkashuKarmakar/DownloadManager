@@ -1,10 +1,10 @@
-# OmniFetch for Android — v1.4.2
+# OmniFetch for Android — v1.5.0
 
-## What's New in v1.4.2
+## What's New in v1.5.0
 
-- **Fixed Instagram Image Download Error (`Could not decode downloaded image data`):** Strictly scoped Instagram image parsing to `image_versions2` blocks and filtered out `.mp4` / `video_versions` URLs that previously leaked into carousel image downloads.
-- **Improved Image Format Compatibility:** Added `Referer` headers for Meta CDNs, preferred JPEG/PNG/WebP over AVIF, rejected non-image `video/*`/`audio/*` responses immediately, and added Android `ImageDecoder` fallback for WebP/HEIC/AVIF photos.
-- **Cleaner Instagram Titles:** Stripped trailing `"View all ... comments"` and `"Add a comment"` UI text from extracted Instagram captions.
+- **Full Instagram & Facebook Carousel Extraction (All 15+ Images & Videos):** Uses Instagram's authenticated media info API (`/api/v1/media/{id}/info/` via your private `cookies.txt`) so multi-slide posts return **every single image and video** in exact order at best resolution instead of only the first slide.
+- **Mixed Image + Video Carousel Downloads:** Posts containing both images and videos now show a unified preview strip (with play badges on videos), exact breakdown (`X images + Y videos found`), **`Download All N Items`**, and separate **`Images (X)`** / **`Videos (Y)`** buttons.
+- **Fast Multi-Video Facebook Support:** Distinct videos in a Facebook post are also grouped cleanly and downloaded in parallel.
 
 ---
 
@@ -27,5 +27,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.4.2**.
-- **Manual install:** Download **`OmniFetch-v1.4.2-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.5.0**.
+- **Manual install:** Download **`OmniFetch-v1.5.0-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).

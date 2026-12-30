@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.2",
-  "apkFileName": "OmniFetch-v1.4.2-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.4.2-arm64-v8a.apk",
-  "sha256": "e4489a466fba1256b1cc12db33bbf0a56e60c4779d5b0afcbec2d0e3e1ab73e8",
-  "sizeBytes": 58398502,
-  "releaseNotes": "• Fixed Instagram image error ('Could not decode downloaded image data') by scoping image parsing strictly to image_versions2 and blocking video_versions/MP4 URLs\n• Added Meta CDN Referer headers, JPEG/PNG/WebP Accept preference, immediate video/audio MIME rejection, and Android ImageDecoder fallback\n• Cleaned trailing 'View all ... comments' text from extracted Instagram titles"
+  "versionCode": 8,
+  "versionName": "1.5.0",
+  "apkFileName": "OmniFetch-v1.5.0-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.5.0-arm64-v8a.apk",
+  "sha256": "26687373a401b691f68596c59e5bf0d4b171047856f7cbbd9ec1656cc25deec4",
+  "sizeBytes": 58401946,
+  "releaseNotes": "• Full Instagram & Facebook carousel extraction (all 15+ images & videos) via Instagram's media info API when cookies.txt is loaded\n• Mixed image + video downloads: unified preview strip with play badges on videos, Download All N Items button, and separate Images / Videos buttons\n• Groups distinct Facebook videos for parallel batch downloading\n• Native-first social link lookup so multi-slide posts aren't rejected or truncated by yt-dlp"
 }
