@@ -1,9 +1,9 @@
-# OmniFetch for Android — v1.9.0
+# OmniFetch for Android — v1.9.1
 
-## What's New in v1.9.0
+## What's New in v1.9.1
 
-- **Full In-App Video Player for Private Safe Videos:** Private Safe videos now open in OmniFetch's full `PlayerActivity` streaming directly from encrypted storage (`vault://` via `EncryptedVaultDataSource`), giving them identical features: pinch-to-zoom (`1.0x`–`5.0x`) & pan, horizontal hold-and-swipe live seeking, vertical brightness/volume swipes, double-tap `±10s`, portrait/landscape rotation, auto-hide title bar, Single Loop / Repeat All, remembered mute, and previous/next controls — with `FLAG_SECURE` enabled and external open hidden so videos never leave the vault.
-- **Fixed Seek Bar Handle:** Replaced the tall vertical Material 3 slider handle in Private Safe media bars with the sleek `SlimSeekBar` (4dp track + dot thumb).
+- **Private Safe Video Frame Thumbnails & Audio Album Art:** Videos in **Private Safe** now display real `84×52` video frame thumbnails (with play overlay) and audio tracks display embedded album art — decrypted strictly in memory via `MediaDataSource` with zero temp files written to disk.
+- **Full-Screen Private Music Player UI:** Tapping an audio track (or the mini player bar) inside **Private Safe** now opens a full-screen **`PrivateNowPlayingScreen`** matching OmniFetch's **Now Playing** UI (`Cover | Lyric` toggle, album-art gradient, `SlimSeekBar` dot handle, Repeat All / Repeat One / Shuffle toggle, and Up Next queue sheet) — completely isolated from public audio & lock-screen notifications.
 
 ---
 
@@ -26,5 +26,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.9.0**.
-- **Manual install:** Download **`OmniFetch-v1.9.0-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.9.1**.
+- **Manual install:** Download **`OmniFetch-v1.9.1-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
