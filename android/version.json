@@ -1,9 +1,9 @@
 {
-  "versionCode": 29,
-  "versionName": "1.10.11",
-  "apkFileName": "OmniFetch-v1.10.11-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.11-arm64-v8a.apk",
-  "sha256": "3a9e43cd5c6c216f34b90b8581193da06a86e4263eae0cf3d1fc7e8cebd7c418",
-  "sizeBytes": 58595462,
-  "releaseNotes": "• Fixed Facebook /share/v/ and /share/r/ video links by tracking the resolved canonical redirect URL and scoping video extraction by video ID\n• Keeps both exact videos and exact images (with zero timeline bleed) across single videos, multi-photo posts, and mixed carousels"
+  "versionCode": 30,
+  "versionName": "1.10.12",
+  "apkFileName": "OmniFetch-v1.10.12-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.12-arm64-v8a.apk",
+  "sha256": "128b8fbbb26b801d895ed90cfb4ddc8b20a4a4ed7b2825d5e542a99d9d17a8bb",
+  "sizeBytes": 58620258,
+  "releaseNotes": "• Added a vertical three-dots button beside every track in the main Audio tab and upgraded Private Safe audio rows to open the same dark options sheet with red Cancel\n• Fully functional actions: Play next, Add to play queue, Add to Playlist (separate isolated public & Private Safe stores), Album tracklist browser, Song Info, Set as Ringtone, Share file, and Delete (plus Rename / Export / Move out inside Private Safe)"
 }
