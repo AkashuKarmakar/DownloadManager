@@ -1,8 +1,8 @@
-# OmniFetch for Android — v1.10.12
+# OmniFetch for Android — v1.10.13
 
-## What's New in v1.10.12
+## What's New in v1.10.13
 
-- **Music Three-Dots Options Menu (Main Audio + Private Safe):** Added a vertical three-dots button beside every track in the **Audio** tab and upgraded **Private Safe** audio rows to open the same dark bottom sheet with red **Cancel** and fully functional actions: **Play next**, **Add to play queue**, **Add to Playlist** (persistent, isolated playlists for public vs Private Safe), **Album** tracklist browser, **Song Info**, **Set as Ringtone**, **Share file**, and **Delete** (plus **Rename / Export / Move out** inside Private Safe).
+- **Video Three-Dots Options Menu (Main Video + Private Safe):** Added a vertical three-dots button beside every video in the **Video** tab and upgraded **Private Safe** video rows to open the same sleek dark options sheet with red **Cancel** and working actions: **Play**, **Add to Playlist** (isolated public & Private Safe video playlists), **Folder**, **Video Info** (duration, resolution, size, format, location), **Share file**, and **Delete** (plus **Rename / Export / Move out** inside Private Safe).
 
 ---
 
@@ -25,5 +25,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.12**.
-- **Manual install:** Download **`OmniFetch-v1.10.12-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.13**.
+- **Manual install:** Download **`OmniFetch-v1.10.13-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
