@@ -1,9 +1,9 @@
 {
-  "versionCode": 34,
-  "versionName": "1.10.16",
-  "apkFileName": "OmniFetch-v1.10.16-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.16-arm64-v8a.apk",
-  "sha256": "171df4eac10254c1e9fb2d3253f9db763d5f10af49ad7dc6ae211b6cd7cb4722",
-  "sizeBytes": 58635106,
-  "releaseNotes": "• Fixed a launch crash in the custom bottom-docked video player controls by using the platform borderless ripple attribute (?android:attr/selectableItemBackgroundBorderless)\n• Bottom-docked Previous, -10s, Play/Pause, +10s, and Next controls beneath the seek bar and timestamp for both main and Private Safe video playback"
+  "versionCode": 35,
+  "versionName": "1.10.17",
+  "apkFileName": "OmniFetch-v1.10.17-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.17-arm64-v8a.apk",
+  "sha256": "fc63f21cb73939fb194c6cb93d34c0b0efbe3e06c9678fcf54182c68a50cd886",
+  "sizeBytes": 58634638,
+  "releaseNotes": "• Fixed last-played song reverting to the first track in the list when closing OmniFetch from Recents\n• Matches media transitions by URI, ignores empty-timeline teardown callbacks, detaches the listener before releasing ExoPlayer, and commits the exact track & position synchronously on app close"
 }
