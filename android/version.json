@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "1.10.13",
-  "apkFileName": "OmniFetch-v1.10.13-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.13-arm64-v8a.apk",
-  "sha256": "28e60e2666e752c6f6eb582409532613209bf7eede5c092de9d134fae3c8f376",
-  "sizeBytes": 58628766,
-  "releaseNotes": "• Added a vertical three-dots button beside every video in the main Video tab and upgraded Private Safe video rows to open the same dark options sheet with red Cancel\n• Fully functional actions: Play, Add to Playlist (isolated public & Private Safe video playlists), Folder, Video Info (duration, resolution, size, format, location), Share file, and Delete (plus Rename / Export / Move out inside Private Safe)"
+  "versionCode": 32,
+  "versionName": "1.10.14",
+  "apkFileName": "OmniFetch-v1.10.14-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.14-arm64-v8a.apk",
+  "sha256": "8e4b7bfc92b250eeb4432b71e2d7ef2cd82ce780cb1ab67bfa435f9a0c34c8a0",
+  "sizeBytes": 58632390,
+  "releaseNotes": "• Keep screen awake while videos are playing or buffering in both the main in-app video player and Private Safe video playback\n• Automatically releases the screen-on lock when paused, ended, or closed to preserve battery"
 }
