@@ -1,10 +1,9 @@
-# OmniFetch for Android — v1.10.8
+# OmniFetch for Android — v1.10.9
 
-## What's New in v1.10.8
+## What's New in v1.10.9
 
-- **Accurate Multi-Item Gallery Routing:** Only short-circuits `yt-dlp` for confirmed primary-tier multi-video albums (or image-only galleries); loose `tier=3` page scans now properly let `yt-dlp` run its native extractors first.
-- **Download Error Diagnostics:** Logs classified and raw download failure causes to aid troubleshooting when falling back across engines.
-- **Includes v1.10.6–v1.10.7:** Multi-video & mixed album tap-to-select batch downloads with per-video poster thumbnails, CMS `license_code` URL resolver, single-pass redirect + Range probing, safe `yt-dlp` page-URL fallback, and apostrophe-safe OpenGraph titles.
+- **File Size Preview for Every Format:** Shows exact or estimated (`~`) file sizes directly inside every quality chip (`4K`, `1440p`, `1080p`, `720p`, `480p`, `360p`, `Best`, and `Audio MP3` based on your chosen Settings bitrate), on the primary Download button, on every individual image/video thumbnail in multi-item galleries, and as totals on batch download buttons (`Download All / Selected`).
+- **Fast Non-Blocking Size Probing:** YouTube and `yt-dlp` sizes load immediately from format metadata, while direct web videos, social media clips, and images probe sizes concurrently in the background via bounded `HEAD`/`Range` requests so extraction stays fast.
 
 ---
 
@@ -27,5 +26,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.8**.
-- **Manual install:** Download **`OmniFetch-v1.10.8-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.9**.
+- **Manual install:** Download **`OmniFetch-v1.10.9-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).

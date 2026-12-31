@@ -1,9 +1,9 @@
 {
-  "versionCode": 26,
-  "versionName": "1.10.8",
-  "apkFileName": "OmniFetch-v1.10.8-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.8-arm64-v8a.apk",
-  "sha256": "413be3e5e29f7b0688eadcad2134ab0fdeb842619807ae75f4c449587bf37311",
-  "sizeBytes": 58587478,
-  "releaseNotes": "• Only short-circuits yt-dlp for confirmed primary-tier multi-video albums or image-only galleries (loose tier=3 scans now properly let yt-dlp run)\n• Added detailed download failure diagnostics for troubleshooting engine fallbacks\n• Includes v1.10.6–v1.10.7: multi-video & mixed album tap-to-select batch downloads with per-video poster thumbnails, CMS license_code URL resolver, single-pass redirect + Range probing, safe yt-dlp page-URL fallback, and apostrophe-safe OpenGraph titles"
+  "versionCode": 27,
+  "versionName": "1.10.9",
+  "apkFileName": "OmniFetch-v1.10.9-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.9-arm64-v8a.apk",
+  "sha256": "cc0814f8abeb32ace3b0b6ef9be4379f41ab65dfaabead7f845312c6e5277907",
+  "sizeBytes": 58592902,
+  "releaseNotes": "• Added file size preview for every format: exact or estimated (~) sizes inside every video quality chip (4K, 1440p, 1080p, 720p, 480p, 360p, Best), Audio MP3 (based on your Settings bitrate), and the primary Download button\n• Added individual file size badges on every image and video thumbnail in multi-item galleries, plus dynamic totals on batch download buttons (Download All / Selected)\n• Non-blocking background HEAD/Range size probing keeps link extraction fast for direct web videos, social media clips, and images"
 }
