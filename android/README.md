@@ -1,10 +1,10 @@
-# OmniFetch for Android — v1.10.6
+# OmniFetch for Android — v1.10.8
 
-## What's New in v1.10.6
+## What's New in v1.10.8
 
-- **Standard CMS Player URL Resolver:** Added deterministic `license_code` URL token decoding for embedded `function/0/` player configs, turning previously broken 404/HTML responses into direct parallel MP4 downloads.
-- **Single-Pass Redirect & Range Probing:** Resolved CDN redirects and Range support in a single request (omitting `Origin` on media GETs) so redirector endpoints never hit duplicate probes or stall.
-- **Fallback & Title Fixes:** Direct progressive download failures now fall back to `yt-dlp` using the original page URL instead of the failed direct stream URL, and OpenGraph title parsing no longer truncates at apostrophes (e.g., `'s`).
+- **Accurate Multi-Item Gallery Routing:** Only short-circuits `yt-dlp` for confirmed primary-tier multi-video albums (or image-only galleries); loose `tier=3` page scans now properly let `yt-dlp` run its native extractors first.
+- **Download Error Diagnostics:** Logs classified and raw download failure causes to aid troubleshooting when falling back across engines.
+- **Includes v1.10.6–v1.10.7:** Multi-video & mixed album tap-to-select batch downloads with per-video poster thumbnails, CMS `license_code` URL resolver, single-pass redirect + Range probing, safe `yt-dlp` page-URL fallback, and apostrophe-safe OpenGraph titles.
 
 ---
 
@@ -27,5 +27,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.6**.
-- **Manual install:** Download **`OmniFetch-v1.10.6-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.8**.
+- **Manual install:** Download **`OmniFetch-v1.10.8-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).

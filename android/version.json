@@ -1,9 +1,9 @@
 {
-  "versionCode": 24,
-  "versionName": "1.10.6",
-  "apkFileName": "OmniFetch-v1.10.6-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.6-arm64-v8a.apk",
-  "sha256": "e8ac245ebec58d0f133315a26223464de316ede1a0b1bd608f3bccbf4a47923f",
-  "sizeBytes": 58581002,
-  "releaseNotes": "• Added standard CMS license_code URL hash resolver for embedded function/0/ player configs (fixes 404/HTML errors on direct downloads)\n• Combined CDN redirect resolution and Range probing into a single request and omitted Origin header on media GETs\n• Fixed yt-dlp fallback to use the original page URL after a direct stream failure and fixed OpenGraph title truncation at apostrophes"
+  "versionCode": 26,
+  "versionName": "1.10.8",
+  "apkFileName": "OmniFetch-v1.10.8-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.8-arm64-v8a.apk",
+  "sha256": "413be3e5e29f7b0688eadcad2134ab0fdeb842619807ae75f4c449587bf37311",
+  "sizeBytes": 58587478,
+  "releaseNotes": "• Only short-circuits yt-dlp for confirmed primary-tier multi-video albums or image-only galleries (loose tier=3 scans now properly let yt-dlp run)\n• Added detailed download failure diagnostics for troubleshooting engine fallbacks\n• Includes v1.10.6–v1.10.7: multi-video & mixed album tap-to-select batch downloads with per-video poster thumbnails, CMS license_code URL resolver, single-pass redirect + Range probing, safe yt-dlp page-URL fallback, and apostrophe-safe OpenGraph titles"
 }
