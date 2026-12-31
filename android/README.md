@@ -1,8 +1,8 @@
-# OmniFetch for Android — v1.10.14
+# OmniFetch for Android — v1.10.15
 
-## What's New in v1.10.14
+## What's New in v1.10.15
 
-- **Prevent Screen Dimming & Sleep During Video Playback:** Both the main in-app video player (**Download** / **Video** tabs & Private Safe playback via `PlayerActivity`) and the embedded **Private Safe** video viewer (`PrivateVideoPlayer`) now dynamically keep the screen awake (`FLAG_KEEP_SCREEN_ON`, `keepScreenOn`, and `C.WAKE_MODE_LOCAL`) while a video is playing or buffering, and release the screen lock automatically when paused, ended, or closed so battery is preserved.
+- **Bottom-Docked Video Controls (Main Video + Private Safe):** Moved the **Previous**, **-10s**, **Play/Pause**, **+10s**, and **Next** transport controls from floating in the middle of the video down to the bottom control bar right underneath the seek bar and timestamp for both the main in-app video player (**Download** / **Video** tabs & Private Safe via `PlayerActivity`) and the embedded **Private Safe** video player (`PrivateVideoPlayer`), with a clean bottom gradient scrim and automatic navigation-bar padding.
 
 ---
 
@@ -15,7 +15,7 @@
 - **Quality & Audio Options:** Choose **Best**, **4K / 1440p / 1080p / 720p / 480p / 360p**, **Audio MP3**, or **Image (JPG/PNG)**.
 - **Clipboard & Share Integration:** Share links directly from any app to OmniFetch or tap **Add Link** to auto-load and fetch your latest copied URL.
 - **4-Tab Navigation:** **Download | Video | Audio | Settings**.
-- **Built-in Video Player:** Pinch-to-zoom (`1.0x`–`5.0x`) & pan, horizontal hold-and-swipe live seeking, vertical brightness/volume swipes, double-tap `±10s`, rotate portrait/landscape, auto-hide title bar, Single Loop / Repeat All, remembered mute preference, and automatic keep-screen-on during playback.
+- **Built-in Video Player:** Bottom-docked controls (Previous / -10s / Play-Pause / +10s / Next), pinch-to-zoom (`1.0x`–`5.0x`) & pan, horizontal hold-and-swipe live seeking, vertical brightness/volume swipes, double-tap `±10s`, rotate portrait/landscape, auto-hide title bar, Single Loop / Repeat All, remembered mute preference, and automatic keep-screen-on during playback.
 - **Built-in Local Audio Player:** Scans device audio folders, plays continuously across tabs with mini-player bar, full-screen Now Playing UI (`Cover | Lyric` toggle, album art gradient, slim dot seek bar, queue sheet), custom lock-screen notification with top-right `✕` close button, Repeat All / Single Loop / Shuffle, and resume-where-you-left-off across app restarts.
 - **Auto-Cleanup & Notifications:** Removes completed entries deleted outside the app and displays lock-screen-visible download progress & status notifications.
 - **Optional Private `cookies.txt` & In-App Updates:** Import your own Netscape `cookies.txt` for login-gated Instagram/Facebook/YouTube media, update `yt-dlp` in-app, and receive automatic GitHub APK update notifications under **Settings → App updates**.
@@ -25,5 +25,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.14**.
-- **Manual install:** Download **`OmniFetch-v1.10.14-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.15**.
+- **Manual install:** Download **`OmniFetch-v1.10.15-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).

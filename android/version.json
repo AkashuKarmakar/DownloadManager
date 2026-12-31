@@ -1,9 +1,9 @@
 {
-  "versionCode": 32,
-  "versionName": "1.10.14",
-  "apkFileName": "OmniFetch-v1.10.14-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.14-arm64-v8a.apk",
-  "sha256": "8e4b7bfc92b250eeb4432b71e2d7ef2cd82ce780cb1ab67bfa435f9a0c34c8a0",
-  "sizeBytes": 58632390,
-  "releaseNotes": "• Keep screen awake while videos are playing or buffering in both the main in-app video player and Private Safe video playback\n• Automatically releases the screen-on lock when paused, ended, or closed to preserve battery"
+  "versionCode": 33,
+  "versionName": "1.10.15",
+  "apkFileName": "OmniFetch-v1.10.15-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.15-arm64-v8a.apk",
+  "sha256": "f0a4c98abf8156f4ed28bffcb98bdea4bb8b6537ad8b52362fa0857f4e6bb860",
+  "sizeBytes": 58635106,
+  "releaseNotes": "• Moved video playback controls (Previous, -10s, Play/Pause, +10s, Next) from the center to the bottom bar beneath the seek bar and timestamp\n• Applied to both the main in-app video player and Private Safe video playback, with a bottom gradient scrim and automatic navigation-bar inset padding"
 }
