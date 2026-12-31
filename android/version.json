@@ -1,9 +1,9 @@
 {
-  "versionCode": 27,
-  "versionName": "1.10.9",
-  "apkFileName": "OmniFetch-v1.10.9-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.9-arm64-v8a.apk",
-  "sha256": "cc0814f8abeb32ace3b0b6ef9be4379f41ab65dfaabead7f845312c6e5277907",
-  "sizeBytes": 58592902,
-  "releaseNotes": "• Added file size preview for every format: exact or estimated (~) sizes inside every video quality chip (4K, 1440p, 1080p, 720p, 480p, 360p, Best), Audio MP3 (based on your Settings bitrate), and the primary Download button\n• Added individual file size badges on every image and video thumbnail in multi-item galleries, plus dynamic totals on batch download buttons (Download All / Selected)\n• Non-blocking background HEAD/Range size probing keeps link extraction fast for direct web videos, social media clips, and images"
+  "versionCode": 28,
+  "versionName": "1.10.10",
+  "apkFileName": "OmniFetch-v1.10.10-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.10-arm64-v8a.apk",
+  "sha256": "bf56508dce7e8cd8d114081560ab8027b34171be4b9550d6261741aafb79bea5",
+  "sizeBytes": 58595110,
+  "releaseNotes": "• Scoped Facebook post extraction to the shared post's own balanced JSON all_subattachments block (matched by og:image key) so unrelated timeline photos and videos are never mixed in\n• Fixed truncated file sizes inside the Images (N) and Videos (N) batch buttons by placing the size cleanly on a second line"
 }

@@ -1,9 +1,9 @@
-# OmniFetch for Android — v1.10.9
+# OmniFetch for Android — v1.10.10
 
-## What's New in v1.10.9
+## What's New in v1.10.10
 
-- **File Size Preview for Every Format:** Shows exact or estimated (`~`) file sizes directly inside every quality chip (`4K`, `1440p`, `1080p`, `720p`, `480p`, `360p`, `Best`, and `Audio MP3` based on your chosen Settings bitrate), on the primary Download button, on every individual image/video thumbnail in multi-item galleries, and as totals on batch download buttons (`Download All / Selected`).
-- **Fast Non-Blocking Size Probing:** YouTube and `yt-dlp` sizes load immediately from format metadata, while direct web videos, social media clips, and images probe sizes concurrently in the background via bounded `HEAD`/`Range` requests so extraction stays fast.
+- **Exact Facebook Post Attachment Scoping:** Parses the shared post's own balanced JSON `all_subattachments` block (matched by `og:image` media key) instead of scanning the entire HTML timeline, eliminating extra photos and videos from unrelated posts/comments.
+- **No More Truncated Batch Buttons:** Displays file sizes cleanly on a second line inside the `Images (N)` and `Videos (N)` buttons in the Add Link sheet so counts and sizes are never cut off with `...`.
 
 ---
 
@@ -26,5 +26,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.9**.
-- **Manual install:** Download **`OmniFetch-v1.10.9-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.10**.
+- **Manual install:** Download **`OmniFetch-v1.10.10-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
