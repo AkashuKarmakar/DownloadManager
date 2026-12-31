@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
-  "versionName": "1.10.5",
-  "apkFileName": "OmniFetch-v1.10.5-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.5-arm64-v8a.apk",
-  "sha256": "42653b6bb87e4f4c8bca028304776ab5b7b1f2762372f7c8416649df1580cb4a",
-  "sizeBytes": 58580958,
-  "releaseNotes": "• Added a generic headless WebView media-sniffer fallback for JavaScript-rendered and single-page web apps when static HTML parsing and yt-dlp find no media\n• Immediate ~1–2s return on primary player-config pages without running a redundant yt-dlp probe\n• Skipped duplicate HTML preview fetches for generic links to reduce latency and HTTP 403 rate-limits"
+  "versionCode": 24,
+  "versionName": "1.10.6",
+  "apkFileName": "OmniFetch-v1.10.6-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.6-arm64-v8a.apk",
+  "sha256": "e8ac245ebec58d0f133315a26223464de316ede1a0b1bd608f3bccbf4a47923f",
+  "sizeBytes": 58581002,
+  "releaseNotes": "• Added standard CMS license_code URL hash resolver for embedded function/0/ player configs (fixes 404/HTML errors on direct downloads)\n• Combined CDN redirect resolution and Range probing into a single request and omitted Origin header on media GETs\n• Fixed yt-dlp fallback to use the original page URL after a direct stream failure and fixed OpenGraph title truncation at apostrophes"
 }
