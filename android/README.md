@@ -1,9 +1,8 @@
-# OmniFetch for Android — v1.10.10
+# OmniFetch for Android — v1.10.11
 
-## What's New in v1.10.10
+## What's New in v1.10.11
 
-- **Exact Facebook Post Attachment Scoping:** Parses the shared post's own balanced JSON `all_subattachments` block (matched by `og:image` media key) instead of scanning the entire HTML timeline, eliminating extra photos and videos from unrelated posts/comments.
-- **No More Truncated Batch Buttons:** Displays file sizes cleanly on a second line inside the `Images (N)` and `Videos (N)` buttons in the Add Link sheet so counts and sizes are never cut off with `...`.
+- **Fixed Facebook `/share/v/` & `/share/r/` Video Links:** Tracks the canonical resolved redirect URL (e.g. `/reel/<id>/`, `/videos/<id>/`, `/watch/?v=<id>`) and scopes video extraction by video ID so shared Facebook videos/reels always detect their HD/SD video stream (plus thumbnail) while multi-photo posts continue showing strictly their own exact images/videos with zero timeline bleed.
 
 ---
 
@@ -26,5 +25,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.10**.
-- **Manual install:** Download **`OmniFetch-v1.10.10-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.11**.
+- **Manual install:** Download **`OmniFetch-v1.10.11-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
