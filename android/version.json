@@ -1,9 +1,9 @@
 {
-  "versionCode": 33,
-  "versionName": "1.10.15",
-  "apkFileName": "OmniFetch-v1.10.15-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.15-arm64-v8a.apk",
-  "sha256": "f0a4c98abf8156f4ed28bffcb98bdea4bb8b6537ad8b52362fa0857f4e6bb860",
+  "versionCode": 34,
+  "versionName": "1.10.16",
+  "apkFileName": "OmniFetch-v1.10.16-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.16-arm64-v8a.apk",
+  "sha256": "171df4eac10254c1e9fb2d3253f9db763d5f10af49ad7dc6ae211b6cd7cb4722",
   "sizeBytes": 58635106,
-  "releaseNotes": "• Moved video playback controls (Previous, -10s, Play/Pause, +10s, Next) from the center to the bottom bar beneath the seek bar and timestamp\n• Applied to both the main in-app video player and Private Safe video playback, with a bottom gradient scrim and automatic navigation-bar inset padding"
+  "releaseNotes": "• Fixed a launch crash in the custom bottom-docked video player controls by using the platform borderless ripple attribute (?android:attr/selectableItemBackgroundBorderless)\n• Bottom-docked Previous, -10s, Play/Pause, +10s, and Next controls beneath the seek bar and timestamp for both main and Private Safe video playback"
 }

@@ -1,8 +1,9 @@
-# OmniFetch for Android — v1.10.15
+# OmniFetch for Android — v1.10.16
 
-## What's New in v1.10.15
+## What's New in v1.10.16
 
-- **Bottom-Docked Video Controls (Main Video + Private Safe):** Moved the **Previous**, **-10s**, **Play/Pause**, **+10s**, and **Next** transport controls from floating in the middle of the video down to the bottom control bar right underneath the seek bar and timestamp for both the main in-app video player (**Download** / **Video** tabs & Private Safe via `PlayerActivity`) and the embedded **Private Safe** video player (`PrivateVideoPlayer`), with a clean bottom gradient scrim and automatic navigation-bar padding.
+- **Fixed Video Player Launch Crash:** Replaced `?attr/selectableItemBackgroundBorderless` with `?android:attr/selectableItemBackgroundBorderless` inside the custom bottom-docked video controls layout (`video_player_controls.xml`) so it resolves properly under `Theme.OmniFetch` (`android:Theme.Material.NoActionBar`).
+- **Bottom-Docked Video Controls (Main Video + Private Safe):** **Previous**, **-10s**, **Play/Pause**, **+10s**, and **Next** transport controls now sit cleanly at the bottom beneath the seek bar and timestamp over a smooth gradient scrim with automatic navigation-bar inset padding.
 
 ---
 
@@ -25,5 +26,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.15**.
-- **Manual install:** Download **`OmniFetch-v1.10.15-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.16**.
+- **Manual install:** Download **`OmniFetch-v1.10.16-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
