@@ -1,9 +1,9 @@
 {
-  "versionCode": 37,
-  "versionName": "1.10.19",
-  "apkFileName": "OmniFetch-v1.10.19-arm64-v8a.apk",
-  "downloadUrl": "https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.19/OmniFetch-v1.10.19-arm64-v8a.apk",
-  "sha256": "b1663bba19a5dc7b2516f222617045160a6b9d07cb557597a3ec3d178f2df117",
-  "sizeBytes": 58638470,
-  "releaseNotes": "• Added \"Add to Private Safe\" to the three-dots options menu for both Audio and Video tabs\n• Encrypts the file into Private Safe (preserving downloaded audio cover art) and prompts to either delete the original copy or keep both"
+  "versionCode": 38,
+  "versionName": "1.10.20",
+  "apkFileName": "OmniFetch-v1.10.20-arm64-v8a.apk",
+  "downloadUrl": "https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.20/OmniFetch-v1.10.20-arm64-v8a.apk",
+  "sha256": "813a180c35aba53cd84ff23af61d70370521760143238d75c3b4a1669f7c67b8",
+  "sizeBytes": 58643038,
+  "releaseNotes": "• Added optional All files access (MANAGE_EXTERNAL_STORAGE) so moving audio/video files into Private Safe skips Android's confirmation popup\n• Renamed \"Move out to Downloads\" to \"Move out of Private Safe\" across Audio, Video, and Private Safe menus\n• Restores each moved-out file's original folder and modified timestamp so it returns to its original position instead of jumping to the top"
 }
