@@ -1,9 +1,9 @@
 {
-  "versionCode": 38,
-  "versionName": "1.10.20",
-  "apkFileName": "OmniFetch-v1.10.20-arm64-v8a.apk",
-  "downloadUrl": "https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.20/OmniFetch-v1.10.20-arm64-v8a.apk",
-  "sha256": "813a180c35aba53cd84ff23af61d70370521760143238d75c3b4a1669f7c67b8",
-  "sizeBytes": 58643038,
-  "releaseNotes": "• Added optional All files access (MANAGE_EXTERNAL_STORAGE) so moving audio/video files into Private Safe skips Android's confirmation popup\n• Renamed \"Move out to Downloads\" to \"Move out of Private Safe\" across Audio, Video, and Private Safe menus\n• Restores each moved-out file's original folder and modified timestamp so it returns to its original position instead of jumping to the top"
+  "versionCode": 39,
+  "versionName": "1.10.21",
+  "apkFileName": "OmniFetch-v1.10.21-arm64-v8a.apk",
+  "downloadUrl": "https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.21/OmniFetch-v1.10.21-arm64-v8a.apk",
+  "sha256": "ce0c75b37884882398815c7f4f745e1cb5c57a0ef50aa7dadde64fe3123d677f",
+  "sizeBytes": 58643850,
+  "releaseNotes": "• \"Move out of Private Safe\" no longer inserts an extra entry into the Download section — it restores cleanly to Audio / Video / Gallery\n• Direct streaming decryption for Export to Downloads & Move out of Private Safe (no double-write temp copy, 256 KB buffer) with a live progress bar for large videos"
 }
