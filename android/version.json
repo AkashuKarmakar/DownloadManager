@@ -1,9 +1,9 @@
 {
-  "versionCode": 39,
-  "versionName": "1.10.21",
-  "apkFileName": "OmniFetch-v1.10.21-arm64-v8a.apk",
-  "downloadUrl": "https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.21/OmniFetch-v1.10.21-arm64-v8a.apk",
-  "sha256": "ce0c75b37884882398815c7f4f745e1cb5c57a0ef50aa7dadde64fe3123d677f",
-  "sizeBytes": 58643850,
-  "releaseNotes": "• \"Move out of Private Safe\" no longer inserts an extra entry into the Download section — it restores cleanly to Audio / Video / Gallery\n• Direct streaming decryption for Export to Downloads & Move out of Private Safe (no double-write temp copy, 256 KB buffer) with a live progress bar for large videos"
+  "versionCode": 40,
+  "versionName": "1.10.22",
+  "apkFileName": "OmniFetch-v1.10.22-arm64-v8a.apk",
+  "downloadUrl": "https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.22/OmniFetch-v1.10.22-arm64-v8a.apk",
+  "sha256": "f37eadfcc9d688d98d8052bfe09d24819bf7c207c8dfbc1e98fc1dc0b7c4a66f",
+  "sizeBytes": 58700270,
+  "releaseNotes": "• Added new Image tab beside Video (Download | Video | Image | Audio | Settings) with floating Photos | Albums | Explore switcher\n• Datewise 4-column Photos grid, 3-column Albums grid, Explore smart categories, full-screen zoom/swipe viewer, and Add to Private Safe\n• Added 30-day Recently deleted section inside Albums with Recover (original folder & date) and Permanently delete / Cancel"
 }
