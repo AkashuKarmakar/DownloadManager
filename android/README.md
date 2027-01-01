@@ -19,7 +19,7 @@
 - **Built-in Video Player:** Bottom-docked controls (Previous / -10s / Play-Pause / +10s / Next), pinch-to-zoom (`1.0x`–`5.0x`) & pan, horizontal hold-and-swipe live seeking, vertical brightness/volume swipes, double-tap `±10s`, rotate portrait/landscape, auto-hide title bar, Single Loop / Repeat All, remembered mute preference, and automatic keep-screen-on during playback.
 - **Built-in Local Audio Player:** Scans device audio folders, displays downloaded & embedded cover artwork everywhere, plays continuously across tabs with mini-player bar, full-screen Now Playing UI (`Cover | Lyric` toggle, album art gradient, slim dot seek bar, queue sheet), custom lock-screen notification with top-right `✕` close button, Repeat All / Single Loop / Shuffle, and reliable resume-where-you-left-off across app restarts.
 - **Auto-Cleanup & Notifications:** Removes completed entries deleted outside the app and displays lock-screen-visible download progress & status notifications.
-- **Optional Private `cookies.txt` & In-App Updates:** Import your own Netscape `cookies.txt` for login-gated Instagram/Facebook/YouTube media, update `yt-dlp` in-app, and receive automatic GitHub APK update notifications under **Settings → App updates**.
+- **Optional Private `cookies.txt` & In-App Updates:** Import your own Netscape `cookies.txt` for login-gated Instagram/Facebook/YouTube media, update `yt-dlp` in-app, and receive automatic APK update notifications under **Settings → App updates**.
 - **Privacy First:** No ads, no analytics, no tracking.
 
 ---
@@ -27,4 +27,5 @@
 ## How to Install / Update
 
 - **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.18**.
-- **Manual install:** Download **`OmniFetch-v1.10.18-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **Manual install:** Download **`OmniFetch-v1.10.18-arm64-v8a.apk`** from the [v1.10.18 GitHub Release](https://github.com/AkashuKarmakar/DownloadManager/releases/tag/v1.10.18) and open it on your Android device (Android 7.0+ / API 24+).
+- **Direct APK link:** `https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.18/OmniFetch-v1.10.18-arm64-v8a.apk`

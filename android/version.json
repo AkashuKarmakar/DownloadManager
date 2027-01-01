@@ -2,7 +2,7 @@
   "versionCode": 36,
   "versionName": "1.10.18",
   "apkFileName": "OmniFetch-v1.10.18-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.18-arm64-v8a.apk",
+  "downloadUrl": "https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.18/OmniFetch-v1.10.18-arm64-v8a.apk",
   "sha256": "2efc88c8dd85ca08f02ff578ba275705fe21a3171005b88db6017bd80c2a479f",
   "sizeBytes": 58635946,
   "releaseNotes": "• Added shared cached TrackArtworkLoader so downloaded songs show their cover image in Now Playing (with dynamic gradient), Audio tab docked bar & rows, mini-player bar, and lock-screen notifications\n• Upgraded Private Safe encrypted thumbnail saving to support http(s), file://, and content:// cover sources with browser User-Agent and empty-write cleanup"
