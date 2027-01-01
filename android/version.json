@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
-  "versionName": "1.10.18",
-  "apkFileName": "OmniFetch-v1.10.18-arm64-v8a.apk",
-  "downloadUrl": "https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.18/OmniFetch-v1.10.18-arm64-v8a.apk",
-  "sha256": "2efc88c8dd85ca08f02ff578ba275705fe21a3171005b88db6017bd80c2a479f",
-  "sizeBytes": 58635946,
-  "releaseNotes": "• Added shared cached TrackArtworkLoader so downloaded songs show their cover image in Now Playing (with dynamic gradient), Audio tab docked bar & rows, mini-player bar, and lock-screen notifications\n• Upgraded Private Safe encrypted thumbnail saving to support http(s), file://, and content:// cover sources with browser User-Agent and empty-write cleanup"
+  "versionCode": 37,
+  "versionName": "1.10.19",
+  "apkFileName": "OmniFetch-v1.10.19-arm64-v8a.apk",
+  "downloadUrl": "https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.19/OmniFetch-v1.10.19-arm64-v8a.apk",
+  "sha256": "b1663bba19a5dc7b2516f222617045160a6b9d07cb557597a3ec3d178f2df117",
+  "sizeBytes": 58638470,
+  "releaseNotes": "• Added \"Add to Private Safe\" to the three-dots options menu for both Audio and Video tabs\n• Encrypts the file into Private Safe (preserving downloaded audio cover art) and prompts to either delete the original copy or keep both"
 }

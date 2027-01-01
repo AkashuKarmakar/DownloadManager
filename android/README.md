@@ -1,9 +1,8 @@
-# OmniFetch for Android — v1.10.18
+# OmniFetch for Android — v1.10.19
 
-## What's New in v1.10.18
+## What's New in v1.10.19
 
-- **Music Cover Artwork in Both In-App & Private Safe Players:** Added a shared cached `TrackArtworkLoader` that resolves album/cover artwork from embedded ID3/MP4 tags, direct download thumbnails, and matching entries in your Downloads database (by URI or normalized title/filename). Cover art now displays across the full-screen **Now Playing** screen (with matching dynamic gradient), the **Audio** tab docked player bar, **Audio** list rows, the floating mini-player bar on other tabs, and lock-screen media notifications.
-- **Private Safe Thumbnail Preservation:** Upgraded `PrivateVaultManager.saveEncryptedThumbnailFromUrl` to support `http(s)://`, `file://`, and `content://` thumbnails with a browser `User-Agent` and empty-write cleanup so encrypted sidecar artwork stays intact in **Private Safe** audio rows, mini-player bar, and full-screen player.
+- **Add to Private Safe from Three-Dots Menu (Audio & Video):** Added an **"Add to Private Safe"** option inside the three-dots options menu for every song in the **Audio** tab and every video in the **Video** tab. Selecting it encrypts the file directly into Private Safe (preserving downloaded audio cover art as well) and prompts whether to **Delete original** or **Keep both**, using Android 10+ permission-aware deletion. Automatically hidden inside Private Safe itself.
 
 ---
 
@@ -18,6 +17,7 @@
 - **4-Tab Navigation:** **Download | Video | Audio | Settings**.
 - **Built-in Video Player:** Bottom-docked controls (Previous / -10s / Play-Pause / +10s / Next), pinch-to-zoom (`1.0x`–`5.0x`) & pan, horizontal hold-and-swipe live seeking, vertical brightness/volume swipes, double-tap `±10s`, rotate portrait/landscape, auto-hide title bar, Single Loop / Repeat All, remembered mute preference, and automatic keep-screen-on during playback.
 - **Built-in Local Audio Player:** Scans device audio folders, displays downloaded & embedded cover artwork everywhere, plays continuously across tabs with mini-player bar, full-screen Now Playing UI (`Cover | Lyric` toggle, album art gradient, slim dot seek bar, queue sheet), custom lock-screen notification with top-right `✕` close button, Repeat All / Single Loop / Shuffle, and reliable resume-where-you-left-off across app restarts.
+- **Private Safe Vault:** Encrypted in-app storage for audio, video, images, and documents with PIN/biometric lock, **Add to Private Safe** from Audio/Video three-dots menus, recovery options, and zero-leak playback.
 - **Auto-Cleanup & Notifications:** Removes completed entries deleted outside the app and displays lock-screen-visible download progress & status notifications.
 - **Optional Private `cookies.txt` & In-App Updates:** Import your own Netscape `cookies.txt` for login-gated Instagram/Facebook/YouTube media, update `yt-dlp` in-app, and receive automatic APK update notifications under **Settings → App updates**.
 - **Privacy First:** No ads, no analytics, no tracking.
@@ -26,6 +26,6 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.18**.
-- **Manual install:** Download **`OmniFetch-v1.10.18-arm64-v8a.apk`** from the [v1.10.18 GitHub Release](https://github.com/AkashuKarmakar/DownloadManager/releases/tag/v1.10.18) and open it on your Android device (Android 7.0+ / API 24+).
-- **Direct APK link:** `https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.18/OmniFetch-v1.10.18-arm64-v8a.apk`
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.19**.
+- **Manual install:** Download **`OmniFetch-v1.10.19-arm64-v8a.apk`** from the [v1.10.19 GitHub Release](https://github.com/AkashuKarmakar/DownloadManager/releases/tag/v1.10.19) and open it on your Android device (Android 7.0+ / API 24+).
+- **Direct APK link:** `https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.19/OmniFetch-v1.10.19-arm64-v8a.apk`
