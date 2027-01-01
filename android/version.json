@@ -1,9 +1,9 @@
 {
-  "versionCode": 40,
-  "versionName": "1.10.22",
-  "apkFileName": "OmniFetch-v1.10.22-arm64-v8a.apk",
-  "downloadUrl": "https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.22/OmniFetch-v1.10.22-arm64-v8a.apk",
-  "sha256": "f37eadfcc9d688d98d8052bfe09d24819bf7c207c8dfbc1e98fc1dc0b7c4a66f",
-  "sizeBytes": 58700270,
-  "releaseNotes": "• Added new Image tab beside Video (Download | Video | Image | Audio | Settings) with floating Photos | Albums | Explore switcher\n• Datewise 4-column Photos grid, 3-column Albums grid, Explore smart categories, full-screen zoom/swipe viewer, and Add to Private Safe\n• Added 30-day Recently deleted section inside Albums with Recover (original folder & date) and Permanently delete / Cancel"
+  "versionCode": 41,
+  "versionName": "1.10.23",
+  "apkFileName": "OmniFetch-v1.10.23-arm64-v8a.apk",
+  "downloadUrl": "https://github.com/AkashuKarmakar/DownloadManager/releases/download/v1.10.23/OmniFetch-v1.10.23-arm64-v8a.apk",
+  "sha256": "352ded620e3829170aa7e497a5dc8611f0ebe69a88378a5168280dc0e9c14b4b",
+  "sizeBytes": 58691706,
+  "releaseNotes": "• Evenly spaced all 5 bottom navigation tabs (Download | Video | Image | Audio | Settings) with matching outer edge margins so Download and Settings sit symmetrically inset from the screen edges"
 }
