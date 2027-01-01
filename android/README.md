@@ -1,8 +1,9 @@
-# OmniFetch for Android — v1.10.17
+# OmniFetch for Android — v1.10.18
 
-## What's New in v1.10.17
+## What's New in v1.10.18
 
-- **Fixed Last-Played Song Resetting on App Close:** Fixed a Media3 teardown bug where clearing the audio player timeline while closing OmniFetch from Recents caused `onMediaItemTransition(null)` to report index `0` and overwrite the saved last-played song with the first song in the library (while keeping the previous song's duration/position). Transitions now match by URI, stale/empty-timeline callbacks are ignored, the listener is detached before release, and the exact last-played song & position are committed synchronously on teardown.
+- **Music Cover Artwork in Both In-App & Private Safe Players:** Added a shared cached `TrackArtworkLoader` that resolves album/cover artwork from embedded ID3/MP4 tags, direct download thumbnails, and matching entries in your Downloads database (by URI or normalized title/filename). Cover art now displays across the full-screen **Now Playing** screen (with matching dynamic gradient), the **Audio** tab docked player bar, **Audio** list rows, the floating mini-player bar on other tabs, and lock-screen media notifications.
+- **Private Safe Thumbnail Preservation:** Upgraded `PrivateVaultManager.saveEncryptedThumbnailFromUrl` to support `http(s)://`, `file://`, and `content://` thumbnails with a browser `User-Agent` and empty-write cleanup so encrypted sidecar artwork stays intact in **Private Safe** audio rows, mini-player bar, and full-screen player.
 
 ---
 
@@ -16,7 +17,7 @@
 - **Clipboard & Share Integration:** Share links directly from any app to OmniFetch or tap **Add Link** to auto-load and fetch your latest copied URL.
 - **4-Tab Navigation:** **Download | Video | Audio | Settings**.
 - **Built-in Video Player:** Bottom-docked controls (Previous / -10s / Play-Pause / +10s / Next), pinch-to-zoom (`1.0x`–`5.0x`) & pan, horizontal hold-and-swipe live seeking, vertical brightness/volume swipes, double-tap `±10s`, rotate portrait/landscape, auto-hide title bar, Single Loop / Repeat All, remembered mute preference, and automatic keep-screen-on during playback.
-- **Built-in Local Audio Player:** Scans device audio folders, plays continuously across tabs with mini-player bar, full-screen Now Playing UI (`Cover | Lyric` toggle, album art gradient, slim dot seek bar, queue sheet), custom lock-screen notification with top-right `✕` close button, Repeat All / Single Loop / Shuffle, and reliable resume-where-you-left-off across app restarts.
+- **Built-in Local Audio Player:** Scans device audio folders, displays downloaded & embedded cover artwork everywhere, plays continuously across tabs with mini-player bar, full-screen Now Playing UI (`Cover | Lyric` toggle, album art gradient, slim dot seek bar, queue sheet), custom lock-screen notification with top-right `✕` close button, Repeat All / Single Loop / Shuffle, and reliable resume-where-you-left-off across app restarts.
 - **Auto-Cleanup & Notifications:** Removes completed entries deleted outside the app and displays lock-screen-visible download progress & status notifications.
 - **Optional Private `cookies.txt` & In-App Updates:** Import your own Netscape `cookies.txt` for login-gated Instagram/Facebook/YouTube media, update `yt-dlp` in-app, and receive automatic GitHub APK update notifications under **Settings → App updates**.
 - **Privacy First:** No ads, no analytics, no tracking.
@@ -25,5 +26,5 @@
 
 ## How to Install / Update
 
-- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.17**.
-- **Manual install:** Download **`OmniFetch-v1.10.17-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).
+- **In-app update (recommended):** Open **OmniFetch → Settings → App updates → Update & Install v1.10.18**.
+- **Manual install:** Download **`OmniFetch-v1.10.18-arm64-v8a.apk`** from this folder and open it on your Android device (Android 7.0+ / API 24+).

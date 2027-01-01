@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "versionName": "1.10.17",
-  "apkFileName": "OmniFetch-v1.10.17-arm64-v8a.apk",
-  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.17-arm64-v8a.apk",
-  "sha256": "fc63f21cb73939fb194c6cb93d34c0b0efbe3e06c9678fcf54182c68a50cd886",
-  "sizeBytes": 58634638,
-  "releaseNotes": "• Fixed last-played song reverting to the first track in the list when closing OmniFetch from Recents\n• Matches media transitions by URI, ignores empty-timeline teardown callbacks, detaches the listener before releasing ExoPlayer, and commits the exact track & position synchronously on app close"
+  "versionCode": 36,
+  "versionName": "1.10.18",
+  "apkFileName": "OmniFetch-v1.10.18-arm64-v8a.apk",
+  "downloadUrl": "https://raw.githubusercontent.com/AkashuKarmakar/DownloadManager/main/android/OmniFetch-v1.10.18-arm64-v8a.apk",
+  "sha256": "2efc88c8dd85ca08f02ff578ba275705fe21a3171005b88db6017bd80c2a479f",
+  "sizeBytes": 58635946,
+  "releaseNotes": "• Added shared cached TrackArtworkLoader so downloaded songs show their cover image in Now Playing (with dynamic gradient), Audio tab docked bar & rows, mini-player bar, and lock-screen notifications\n• Upgraded Private Safe encrypted thumbnail saving to support http(s), file://, and content:// cover sources with browser User-Agent and empty-write cleanup"
 }
